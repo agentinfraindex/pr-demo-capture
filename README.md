@@ -1,5 +1,9 @@
 # pr-demo-capture
 
+![pr-demo-capture demo](docs/demo.gif)
+
+Recorded by `capture run` on a real docs-site PR: commit stamp, happy and error paths, fake secrets blurred.
+
 Record a pull-request demo from a JSON steps file. Each scenario opens a fresh Chromium context, exercises the UI, checks the result, and produces a clip stamped with the source revision. A single command turns the clips into a captioned MP4, a GIF, and Markdown for the PR. Any coding agent, editor integration, or shell script can drive the same CLI.
 
 ## Quickstart
