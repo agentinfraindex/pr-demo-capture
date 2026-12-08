@@ -1,0 +1,14 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f2efe8; color: #162c32; font: 18px/1.5 system-ui, sans-serif }
+main { max-width: 860px; margin: 0 auto; padding: 9vh 7vw }
+header, .label { font: 600 13px/1.4 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #346959 }
+h1, h2 { line-height: 1.1; letter-spacing: -.03em }
+h1 { font: 500 clamp(32px, 5vw, 60px)/1.1 Georgia, serif; margin: .4em 0 .6em }
+h2 { font-size: clamp(23px, 3vw, 38px); margin: .35em 0 }
+section { background: #fafaf5; border: 1px solid #cdcfc4; border-top: 4px solid #377563; padding: clamp(14px, 3vw, 36px) }
+.actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 24px }
+#status { color: #256550; font-weight: 600 }
+button, a { background: #20584c; color: white; padding: 10px 18px; font: inherit; border: 0; border-radius: 4px; cursor: pointer }
+a { display: inline-block }
+
+small { display: block; margin-top: 14px; font-size: 13px; color: #486258 }

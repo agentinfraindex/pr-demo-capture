@@ -1,0 +1,37 @@
+{
+  "name": "pr-demo-capture",
+  "version": "0.1.0",
+  "description": "Record redacted, commit-stamped UI demos for pull requests",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "capture": "bin/capture.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "schema",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "example": "node bin/capture.mjs run examples/steps.example.json"
+  },
+  "dependencies": {
+    "playwright": "~1.65.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentinfraindex/pr-demo-capture.git"
+  },
+  "homepage": "https://github.com/agentinfraindex/pr-demo-capture#readme",
+  "bugs": {
+    "url": "https://github.com/agentinfraindex/pr-demo-capture/issues"
+  }
+}

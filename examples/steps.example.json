@@ -1,0 +1,78 @@
+{
+  "name": "Release review",
+  "baseUrl": "http://127.0.0.1:4321",
+  "serve": {
+    "command": "node examples/demo-app/server.mjs",
+    "waitUrl": "http://127.0.0.1:4321"
+  },
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "redact": {
+    "selectors": [".review-group"]
+  },
+  "scenarios": [
+    {
+      "id": "approve",
+      "title": "Approve a change",
+      "kind": "happy",
+      "caption": "Open the review queue",
+      "steps": [
+        {
+          "goto": "/"
+        },
+        {
+          "expectStatus": 200
+        },
+        {
+          "wait": 600
+        },
+        {
+          "caption": "Approve the navigation update"
+        },
+        {
+          "click": "text=Approve change"
+        },
+        {
+          "expectText": "Approved for release"
+        },
+        {
+          "wait": 650
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "Recover a missing review",
+      "kind": "error",
+      "caption": "A missing review returns a 404",
+      "steps": [
+        {
+          "goto": "/reviews/missing"
+        },
+        {
+          "expectStatus": 404
+        },
+        {
+          "expectText": "This review could not be found."
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "caption": "Return to the review queue"
+        },
+        {
+          "click": "text=Back to queue"
+        },
+        {
+          "expectText": "Navigation refresh"
+        },
+        {
+          "wait": 500
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review queue</title><link rel="stylesheet" href="/style.css"></head>
+<body><main><header>Release desk</header><h1>Review queue</h1>
+<section><p class="label">Interface update</p><h2>Navigation refresh</h2>
+<p>Confirm the updated navigation is ready for the next release.</p>
+<div class="actions"><span id="status" role="status">Awaiting review</span><button>Approve change</button></div><small>Review group · <span class="review-group">Interface team</span></small></section>
+</main><script>
+document.querySelector('button').addEventListener('click', event => {
+  document.querySelector('#status').textContent = 'Approved for release'
+  event.currentTarget.remove()
+})
+</script></body></html>
